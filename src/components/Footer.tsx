@@ -1,11 +1,8 @@
 function Footer() {
     return (
-        <>
-            <hr />
-            <footer>
-                <p>Musical Instruments - University Project</p>
-            </footer>
-        </>
+        <footer className="bg-[#654321] text-white text-center p-4">
+            <p>Musical Instruments - University Project</p>
+        </footer>
     );
 }
 

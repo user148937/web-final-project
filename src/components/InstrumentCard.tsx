@@ -2,12 +2,14 @@ import type { Instrument } from "../instruments";
 
 function InstrumentCard({ instrument }: { instrument: Instrument }) {
     return (
-        <div className="instrument">
-            <h3><a href={instrument.id + ".html"}>{instrument.name}</a></h3>
+        <div className="border border-stone-300 rounded p-4 text-center">
+            <h3 className="text-xl font-bold text-[#654321] mb-2">
+                <a className="hover:underline" href={instrument.id + ".html"}>{instrument.name}</a>
+            </h3>
             <a href={instrument.id + ".html"}>
-                <img src={instrument.image} alt={instrument.name} width="180" />
+                <img className="w-full h-44 object-contain rounded" src={instrument.image} alt={instrument.name} />
             </a>
-            <p>{instrument.type}</p>
+            <p className="mt-2">{instrument.type}</p>
         </div>
     );
 }

@@ -1,6 +1,20 @@
 import { defineConfig } from "vite";
+import tailwindcss from "@tailwindcss/vite";
+import { api } from "./server/api";
 
 export default defineConfig({
+    plugins: [
+        tailwindcss(),
+        {
+            name: "music-api",
+            configureServer(server) {
+                server.middlewares.use(api);
+            },
+            configurePreviewServer(server) {
+                server.middlewares.use(api);
+            }
+        }
+    ],
     base: "./",
     build: {
         rollupOptions: {
