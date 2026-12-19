@@ -7,7 +7,7 @@ function InstrumentCard({ instrument }: { instrument: Instrument }) {
                 <a className="hover:underline" href={instrument.id + ".html"}>{instrument.name}</a>
             </h3>
             <a href={instrument.id + ".html"}>
-                <img className="w-full h-44 object-contain rounded" src={instrument.image} alt={instrument.name} />
+                <img className="w-full h-72 object-contain rounded" src={instrument.image} alt={instrument.name} />
             </a>
             <p className="mt-2">{instrument.type}</p>
         </div>

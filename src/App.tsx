@@ -10,7 +10,7 @@ function App({ page }: { page: string }) {
     const { instruments, loading, error } = useInstruments();
     const auth = useAuth();
     const instrument = instruments.find(item => item.id === page);
-    let title = "Musical Instruments";
+    let title = "AWTAR";
     let content;
 
     if (page === "login") {

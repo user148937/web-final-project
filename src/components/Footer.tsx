@@ -1,8 +1,9 @@
 function Footer() {
     return (
-        <footer className="bg-[#654321] text-white text-center p-4">
-            <p>Musical Instruments - University Project</p>
-        </footer>
+<footer className="text-center py-4">
+    <p>© 2026 Musical Instruments. All Rights Reserved.</p>
+    <p>Developed by: Khaled | Saleh | Omar</p>
+</footer>
     );
 }
 

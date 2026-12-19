@@ -2,7 +2,7 @@ function Header({ title, page, user }: { title: string; page: string; user: stri
     return (
         <>
             <header className="bg-[#654321] text-white text-center p-5">
-                <h1 className="text-2xl sm:text-3xl font-bold">{title}</h1>
+                <h1 className="text-4xl font-bold" style={{ fontFamily: 'Georgia, serif' }}> {title}</h1>
             </header>
             <nav className="bg-[#e5d3b3] text-[#654321] flex flex-wrap justify-center gap-2 sm:gap-4 p-3">
                 <a href="index.html" aria-current={page === "index" ? "page" : undefined}>Home</a>

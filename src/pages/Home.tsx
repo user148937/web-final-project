@@ -12,9 +12,8 @@ function Home({ instruments }: { instruments: Instrument[] }) {
 
     return (
         <main className="bg-white w-[94%] max-w-[840px] mx-auto my-5 p-5 rounded flex-1">
-            <h2 className="text-2xl font-bold text-[#654321] mb-2">Welcome to Our Website</h2>
+            <h2 className="text-2xl font-bold text-[#654321] mb-2">the World of Music</h2>
             <p className="mb-5">Learn about different musical instruments and how they are played.</p>
-            <h2 className="text-2xl font-bold text-[#654321] mb-3">Our Instruments</h2>
             <label className="block mb-2" htmlFor="search">Search Instruments:</label>
             <input className="border border-gray-400 rounded p-2 w-full sm:w-72"
                 type="text" id="search" placeholder="Search by name or type"
